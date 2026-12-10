@@ -1,6 +1,6 @@
 # Strategy financing pathways under the June board rules
 
-This supplement was prepared for manuscript v02 and accompanies the shortened v03. It contains the new analysis for Sections 3.7 and 4.7 and Table 5. The historical and long-horizon baseline remain in their original repositories. The comparative experiment uses a dated ledger. All outcomes are conditional on the policies and futures tested.
+The June experiment first appeared in manuscript v02. Sections 3.7 and 4.7 and [Table 6](../tables/table-6.csv) of v08 report its design and results. The historical and long-horizon baseline remain in their original repositories. The comparative experiment uses a dated ledger. All outcomes are conditional on the policies and futures tested.
 
 ## Study and sources
 
@@ -15,7 +15,7 @@ The primary experiment crosses spending authority and information about holder p
 
 | File in results/ | Contents |
 |---|---|
-| attainment.csv | Table 5 and the corresponding 2031 results. Includes the component objectives, accumulation, and cash/joint success with uninterrupted daily closing reserve coverage. |
+| attainment.csv | Table 6 and the corresponding 2031 results. Includes the component objectives, accumulation, and cash/joint success with uninterrupted daily closing reserve coverage. |
 | paired_changes.csv | Gains, losses, shared successes and shared failures for each comparison on the same paths. |
 | endpoints.csv | All 2,000 primary endpoint records in tabular form with policy, authority, forecast, path hash, first missed obligation, share outcomes and board diagnostics. |
 | transitions.csv and new_cash_failures.csv | Changes in cash or joint outcomes and first missed obligations among newly failing cash paths. |

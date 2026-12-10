@@ -37,6 +37,25 @@ def check(condition, message):
         raise ValueError(message)
 
 
+def attainment_table():
+    records = read_json(OCTOBER / "attainment.json")
+    counts = {(record["policy"], record["horizon"]): record for record in records}
+    check(len(records) == len(counts) == 16, "Table 3 needs eight policies at both horizons")
+    fields = ("cash_service", "preferred_continuity", "common_preservation", "joint_success", "bitcoin_growth")
+    families = (("common", "Common"), ("dual", "Dual"), ("capped", "Capped dual"), ("retire", "Retirement"))
+    rows = []
+    for months in (3, 12):
+        for family, name in families:
+            policy = f"{family}_{months}m"
+            row = [f"{name} {months}m"]
+            for horizon in ("2031-06-30", HORIZON):
+                record = counts[policy, horizon]
+                check(record["n"] == 2000, f"Table 3 denominator differs for {policy} at {horizon}")
+                row.extend(f"{record[field]:,}" for field in fields)
+            rows.append(row)
+    return rows
+
+
 def scenario_table():
     raw = read_json(OCTOBER / "scenario-discovery.json")
     fits = {r["failure_of"]: r for r in raw["displayed"]}
@@ -96,7 +115,7 @@ def board_table():
     first = next(iter(groups.values()))
     check(len(groups) == 8 and len(first) == 125, "June design")
     rows = []
-    for auth, name in (("pooled", "Pooled"), ("june", "June rules")):
+    for auth, name in (("pooled", "Pooled"), ("june", "June 2026 rules")):
         for forecast, label in (("informed", "Informed"), ("fixed50", "50%")):
             row = [name, label]
             for policy in ("common_12m", "retire_12m"):
@@ -213,7 +232,7 @@ def audit_matched_funding():
           "Matched-funding alternative failures")
     quadrants = Counter((x > 0, x == 0, y > 0) for x,y in points)
     check(quadrants == {(True, False, True):33, (True, False, False):29,
-                        (False, False, False):26, (False, True, False):2}, "Figure 6 signed changes")
+                        (False, False, False):26, (False, True, False):2}, "Figure 5 signed changes")
     return {"matched": half["n"], "shared_survivors": len(points),
             "median_change_sats": round(median(x for x,y in points)),
             "median_change_backing_usd": round(median(y for x,y in points), 2)}
@@ -225,8 +244,13 @@ def rebuild(destination):
         stage = Path(temp) / "output"
         tables = stage / "tables"
         tables.mkdir(parents=True)
-        calculations = {"3":(1,scenario_table()), "4":(2,distribution_table()),
-                        "5":(2,board_table()), "A2":(1,note_schedule())}
+        calculations = {
+            "3": (2, attainment_table()),
+            "4": (1, scenario_table()),
+            "5": (2, distribution_table()),
+            "6": (2, board_table()),
+            "A2": (1, note_schedule()),
+        }
         for source in sorted(PUBLISHED.glob("table-*.csv")):
             label = source.stem.removeprefix("table-")
             if label in calculations:
@@ -249,4 +273,4 @@ def rebuild(destination):
         if destination.exists():
             raise FileExistsError(destination)
         os.rename(stage, destination)
-    print(f"Rebuilt seven figures and verified four numerical tables. Nine manuscript tables available in {tables.name}/ under {destination}.")
+    print(f"Rebuilt six figures and verified five numerical tables. Ten manuscript tables available in {tables.name}/ under {destination}.")

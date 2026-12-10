@@ -1,6 +1,6 @@
 # Source documents
 
-The numbered notes use the journal manuscript’s numbering. For calculations in Section 5.2, the quarter-end holdings and both share counts come from the September Form 10-Q. The October results announcement dates shareholder approval and the subsequent change in the STRC dividend calendar.
+The numbers below identify entries in this source register. For calculations in Section 5.2, the quarter-end holdings and both share counts come from the September Form 10-Q. The October results announcement dates shareholder approval and the subsequent change in the STRC dividend calendar.
 
 - Note 1. [https://www.strategy.com/mstr/brief](https://www.strategy.com/mstr/brief).
 - Note 2. [First treasury purchase](https://www.sec.gov/Archives/edgar/data/1050446/000119312520215604/d921849dex991.htm), [Convertible senior note pricing](https://www.strategy.com/press/microstrategy-announces-pricing-of-offering-of-convertible-senior-notes_12-09-2020).

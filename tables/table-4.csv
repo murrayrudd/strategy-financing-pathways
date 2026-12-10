@@ -1,7 +1,4 @@
-,Main subset (125 futures),,,Challenge subset (128 futures),,
-Distribution screen,Common,Ordinary retire.,Protected retire.,Common,Ordinary retire.,Protected retire.
-Annual allowance,48,36,50,41,34,43
-Rolling allowance,48,36,42,40,34,38
-No added allowance,67,69,69,53,57,57
-Net assets,67,69,69,53,57,57
-"Net assets, 20% haircut",67,69,69,53,57,57
+Failure outcome,Fitted condition for 12-month common financing,Holdout density / coverage (%),Challenge density / coverage (%),"Validated fits, all settings"
+Cash service,Two fitted regions with low precision,20.5 / 92.3,16.0 / 77.8,0 / 32
+Preferred continuity,Zero allowance or finite annual capacity ≤$2.44bn,89.5 / 78.2,93.5 / 73.6,27 / 32
+Common backing,Underlying annual Bitcoin trend ≤9.69%,90.9 / 91.6,91.5 / 87.3,32 / 32

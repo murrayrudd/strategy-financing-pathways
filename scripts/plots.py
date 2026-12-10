@@ -91,31 +91,6 @@ def diagram(key):
     return fig
 
 
-def heatmap():
-    lookup={(r["policy"],r["horizon"]):r for r in read_json(OCTOBER/"attainment.json")}
-    fields=["cash_service","preferred_continuity","common_preservation","joint_success","bitcoin_growth"]
-    fig,axes=plt.subplots(1,2,figsize=(9.0,3.45),sharey=True)
-    fig.subplots_adjust(left=.17,right=.985,bottom=.105,top=.90,wspace=.085)
-    for panel,(ax,year) in enumerate(zip(axes,(2031,2033))):
-        rows=[lookup[p,f"{year}-06-30"] for p in POLICIES]
-        if not all(row["n"]==2000 for row in rows):
-            raise ValueError("Figure 4 denominator differs")
-        vals=np.array([[row[f] for f in fields] for row in rows])
-        ax.imshow(vals,aspect="auto",interpolation="nearest",cmap="Greys",vmin=0,vmax=2150)
-        for (i,j),v in np.ndenumerate(vals):
-            ax.text(j,i,f"{v:,}",ha="center",va="center",fontsize=8,color="white" if v>1530 else INK)
-        ax.set_xticks(range(5),["Cash","Pref.","Backing","Joint","BTC/sh."])
-        ax.set_yticks(range(8),LABELS)
-        ax.set_xticks(np.arange(-.5,5,1),minor=True)
-        ax.set_yticks(np.arange(-.5,8,1),minor=True)
-        ax.grid(which="minor",color=".8",linewidth=.35)
-        ax.axhline(3.5,color=".45",lw=1.2)
-        ax.tick_params(which="both",length=0,labelleft=panel==0)
-        ax.spines[:].set_visible(False)
-        ax.set_title(f"June {year}",weight="bold")
-    return fig
-
-
 def regret():
     records={r["policy"]:r for r in csv_rows(OCTOBER/"regret.csv")}
     fig,axes=plt.subplots(1,2,figsize=(8.5,3.75),sharey=True)
@@ -126,7 +101,7 @@ def regret():
         for i,policy in enumerate(POLICIES):
             row=records[policy]
             if int(row["shared_survivors"])!=1740:
-                raise ValueError("Figure 5 comparison group differs")
+                raise ValueError("Figure 4 comparison group differs")
             x1,x2=float(row[low])/scale,float(row[high])/scale
             ax.plot([x1,x2],[i,i],color=".4",lw=1.2)
             ax.scatter(x1,i,s=23,color=INK,zorder=3)
@@ -177,7 +152,7 @@ def render_all(target):
     with plt.rc_context({"font.family":"DejaVu Sans","font.size":9,"text.color":INK,
                          "axes.labelcolor":INK,"axes.titlesize":11,"svg.fonttype":"none",
                          "svg.hashsalt":"strategy-financing-pathways-1","pdf.fonttype":42}):
-        for i,create in enumerate((timeline,lambda:diagram("workflow"),lambda:diagram("transactions"),heatmap,regret,funding,sankey),1):
+        for i,create in enumerate((timeline,lambda:diagram("workflow"),lambda:diagram("transactions"),regret,funding,sankey),1):
             fig=create()
             for extension in ("png","svg","pdf"):
                 meta={"Date":None} if extension=="svg" else ({"CreationDate":None,"ModDate":None} if extension=="pdf" else {})
