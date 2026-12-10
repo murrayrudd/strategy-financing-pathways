@@ -1,4 +1,4 @@
-"""Render the six journal figures from the timeline, diagram definitions and October outputs."""
+"""Render the journal figures from the historical records, October outputs and quarterly filing."""
 import csv
 from datetime import date
 import json
@@ -11,6 +11,7 @@ from matplotlib.patches import FancyBboxPatch, Rectangle
 from matplotlib.ticker import MaxNLocator
 import numpy as np
 
+from .quarter_flows import sankey
 from .upstream import ROOT
 
 SOURCES = ROOT / "sources"
@@ -176,7 +177,7 @@ def render_all(target):
     with plt.rc_context({"font.family":"DejaVu Sans","font.size":9,"text.color":INK,
                          "axes.labelcolor":INK,"axes.titlesize":11,"svg.fonttype":"none",
                          "svg.hashsalt":"strategy-financing-pathways-1","pdf.fonttype":42}):
-        for i,create in enumerate((timeline,lambda:diagram("workflow"),lambda:diagram("transactions"),heatmap,regret,funding),1):
+        for i,create in enumerate((timeline,lambda:diagram("workflow"),lambda:diagram("transactions"),heatmap,regret,funding,sankey),1):
             fig=create()
             for extension in ("png","svg","pdf"):
                 meta={"Date":None} if extension=="svg" else ({"CreationDate":None,"ModDate":None} if extension=="pdf" else {})

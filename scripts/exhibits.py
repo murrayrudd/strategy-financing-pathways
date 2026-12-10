@@ -249,4 +249,4 @@ def rebuild(destination):
         if destination.exists():
             raise FileExistsError(destination)
         os.rename(stage, destination)
-    print(f"Rebuilt six figures and verified four numerical tables. Nine manuscript tables available in {tables.name}/ under {destination}.")
+    print(f"Rebuilt seven figures and verified four numerical tables. Nine manuscript tables available in {tables.name}/ under {destination}.")

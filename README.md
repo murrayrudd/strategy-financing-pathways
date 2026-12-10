@@ -11,8 +11,8 @@ A Bitcoin treasury company can meet its debt payments while missing a preferred 
 | Financing history and filed opening balances | [Historical reconstruction at the pinned commit](https://github.com/murrayrudd/strategy-financing-feasibility/tree/29762c888d69e504a81b53b508d3fa8d6d26e862), [source documents](docs/primary-sources.md) |
 | Main and challenge futures, scenario discovery, regret and matched financing | [October RDM release v2.0.0](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0), [October model results used in this manuscript](sources/october/) |
 | June restrictions on reserve and Bitcoin sale proceeds, uncertain noteholder exercise, and financing timing | [Protocol](june/protocol.md), [primary and timing records](june/records/), [paired results](june/results/), [Table 5](tables/table-5.csv) |
-| July–September observations discussed in Section 5.2 | [Filed quarter-end inputs](sources/quarter-end.csv), [share definitions and dividend terms](docs/primary-sources.md) |
-| Six figures, five main tables and four appendix tables | [Journal exhibit map](docs/manuscript-map.md), [original artwork](figures/), [tables](tables/), [captions and notes](docs/captions.csv) |
+| July–September observations discussed in Section 5.2 | [Figure 7. Treasury cash flows](figures/figure-7.png), [reported sources and uses](sources/quarter-cash-flows.csv), [filed quarter-end inputs](sources/quarter-end.csv), [share definitions and dividend terms](docs/primary-sources.md) |
+| Seven figures, five main tables and four appendix tables | [Journal exhibit map](docs/manuscript-map.md), [original artwork](figures/), [tables](tables/), [captions and notes](docs/captions.csv) |
 
 ## Reproduce the journal exhibits
 
@@ -23,7 +23,7 @@ python -m pip install -r requirements.txt
 python reproduce.py quick
 ```
 
-After installation the quick rebuild runs offline. It renders all six figures in PNG, SVG and PDF, recalculates four numerical tables against the manuscript, and exports five descriptive tables. It also checks the opening Bitcoin-per-share break-even calculation, the accumulation near miss, the dated shortfalls, the paired timing check, and the observed September share ratios. Outputs appear in `build/quick/`. Supply a fresh `--work` directory for another run.
+After installation the quick rebuild runs offline. It renders all seven figures in PNG, SVG and PDF, recalculates four numerical tables against the manuscript, and exports five descriptive tables. It also checks the opening Bitcoin-per-share break-even calculation, the accumulation near miss, the dated shortfalls, the paired timing check, and the observed September share ratios. Outputs appear in `build/quick/`. Supply a fresh `--work` directory for another run.
 
 ## Repeat the June experiment
 

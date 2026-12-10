@@ -1,6 +1,6 @@
 # Journal manuscript to evidence
 
-The numbering below follows *Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy*, journal draft v03. The [historical commit](https://github.com/murrayrudd/strategy-financing-feasibility/tree/29762c888d69e504a81b53b508d3fa8d6d26e862) supplies the early reconstruction. The [October v2.0.0 release](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0) supplies the later instrument checks and long-horizon RDM experiment. In the October paper Table 5 covered matched financing. In the journal paper **Table 5 is the June spending-authority and put-forecast experiment.**
+The numbering below follows *Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy*, journal draft v04. The [historical commit](https://github.com/murrayrudd/strategy-financing-feasibility/tree/29762c888d69e504a81b53b508d3fa8d6d26e862) supplies the early reconstruction. The [October v2.0.0 release](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0) supplies the later instrument checks and long-horizon RDM experiment. In the October paper Table 5 covered matched financing. In the journal paper **Table 5 is the June spending-authority and put-forecast experiment.**
 
 ## Figures
 
@@ -12,8 +12,9 @@ The numbering below follows *Financing pathways for a Bitcoin treasury company: 
 | [4. Attainment by policy and date](../figures/figure-4.png) | [Counts for every panel and cell](../sources/october/attainment.json) | `results/analysis/robustness_summary.json` joined to `analysis/bitcoin_per_share_analysis.json` in the October model. Each cell uses 2,000 main futures, continuation valuation and the baseline annual allowance. |
 | [5. Regret by investor objective](../figures/figure-5.png) | [Eight policy rows, medians and 90th percentiles](../sources/october/regret.csv) | October `publication/figure_data/figure_7_regret_objectives.csv`. Both panels use the 1,740 main futures in which all eight policies maintain cash service at June 2033. The Bitcoin panel uses thousands of satoshis. |
 | [6. Substituting STRC at matched funding](../figures/figure-6.png) | [90 paired changes](../sources/october/matched-funding.csv), [reference and alternative cohort counts](../sources/october/funding-cohort.json) | October `publication/figure_data/figure_5_matched_funding.csv`. Of 92 matched main futures, two alternative cash failures are retained in the attainment count. The scatter uses the 90 paired survivors. |
+| [7. Selected sources and uses of treasury cash, July–September 2026](../figures/figure-7.png) | [Filing amounts and units](../sources/quarter-cash-flows.csv), [Sankey plotting code](../scripts/quarter_flows.py) | [Strategy’s September 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm), “Bitcoin Activity and Holdings,” notes (g) and (h), and “Capital Markets Activity.” The figure traces the portion of common proceeds used to purchase Bitcoin and the disclosed uses of Bitcoin sale proceeds. |
 
-All six figures have an [executable plotting script](../scripts/plots.py). [Captions and table notes](captions.csv) give the display conventions used in the manuscript.
+All seven figures have an [executable plotting script](../scripts/plots.py). [Captions and table notes](captions.csv) give the display conventions used in the manuscript.
 
 ## Tables and appendices
 

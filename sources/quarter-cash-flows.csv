@@ -1,0 +1,9 @@
+quarter,measure,amount,unit,filing_section
+2026-Q3,class_a_atm_net_proceeds,5406.890,USD million,Capital Markets Activity / ATM net proceeds
+2026-Q3,class_a_proceeds_used_for_bitcoin,588.093,USD million,Bitcoin Activity and Holdings / purchases and footnote (g)
+2026-Q3,bitcoin_sale_proceeds,348.558,USD million,Bitcoin Activity and Holdings / sales and footnote (h)
+2026-Q3,bitcoin_sale_proceeds_for_preferred_dividends,239.9,USD million,Bitcoin Activity and Holdings / footnote (h)
+2026-Q3,bitcoin_sale_proceeds_for_strc_repurchases,108.6,USD million,Bitcoin Activity and Holdings / footnote (h)
+2026-Q3,bitcoin_purchased,7218,BTC,Bitcoin Activity and Holdings / purchases
+2026-Q3,bitcoin_sold,5552,BTC,Bitcoin Activity and Holdings / sales
+2026-Q3,total_preferred_cash_dividends,419.123,USD million,Liquidity and Capital Resources / Preferred Stock
