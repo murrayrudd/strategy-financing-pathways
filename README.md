@@ -9,7 +9,7 @@ A Bitcoin treasury company can meet its debt payments while missing a preferred 
 | Journal material | Evidence |
 | --- | --- |
 | Financing history and filed opening balances | [Historical reconstruction at the pinned commit](https://github.com/murrayrudd/strategy-financing-feasibility/tree/29762c888d69e504a81b53b508d3fa8d6d26e862), [source documents](docs/primary-sources.md) |
-| Main and challenge futures, scenario discovery, regret and matched financing | [October RDM release v2.0.0](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0), [journal extracts](sources/october/) |
+| Main and challenge futures, scenario discovery, regret and matched financing | [October RDM release v2.0.0](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0), [October model results used in this manuscript](sources/october/) |
 | June restrictions on reserve and Bitcoin sale proceeds, uncertain noteholder exercise, and financing timing | [Protocol](june/protocol.md), [primary and timing records](june/records/), [paired results](june/results/), [Table 5](tables/table-5.csv) |
 | July–September observations discussed in Section 5.2 | [Filed quarter-end inputs](sources/quarter-end.csv), [share definitions and dividend terms](docs/primary-sources.md) |
 | Six figures, five main tables and four appendix tables | [Journal exhibit map](docs/manuscript-map.md), [original artwork](figures/), [tables](tables/), [captions and notes](docs/captions.csv) |
