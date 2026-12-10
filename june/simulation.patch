@@ -1,0 +1,150 @@
+--- a/simulation.py
++++ b/simulation.py
+@@ -59,6 +59,7 @@
+     reference_volatility:float=.65
+     reference_years:float=3.
+     calibrate_opening_quote:bool=True
++    planning_put_fraction:float|None=None  # None reproduces the release's fully informed reserve forecast.
+ 
+ @dataclass(frozen=True)
+ class Policy:
+@@ -202,7 +203,7 @@
+     def due_arrears_usd(self):return sum((p.unpaid*self.fx(k) for k,p in self.pref.items()),Z)
+     def priority_blockers(self,k):
+         total=self.due_arrears_usd()
+-        fully_funded=self.liq.usable>=total and self.liq.legal_budget>=total
++        fully_funded=self.cash_available_for('STRF_dividend')>=total and self.liq.legal_budget>=total
+         blockers=[]
+         for j in ORDER[:ORDER.index(k)]:
+             p=self.pref[j]
+@@ -328,12 +329,15 @@
+             if day.month in ((6,12) if k=='2032' else (3,9)) and day.day==1:
+                 self.coupon_records[(k,day.year,day.month)]=max(Z,self.debt[k]-self.conversions.get(k,{}).get('principal',Z))
+ 
+-    def needed(self,days):
++    def needed(self,days,by_purpose=False):
+         # Known commitments valued at CURRENT rates/FX; no future price queries.
+         until=self.day+timedelta(days=days);amount=self.due_arrears_usd()
++        forecast_fraction = self.a.put_fraction if self.a.planning_put_fraction is None else self.a.planning_put_fraction
+         for e in (self.funding_schedule[bisect_right(self.funding_days,self.day):bisect_right(self.funding_days,until)] if self.sched else []):
+             if self.day<e['pay']<=until and e['nominal']>self.day:
+                 amount+=(self.records[e['id']] if e['id'] in self.records else self.expected_regular(e))*self.fx(e['ticker'])
++        preferred = amount
++        general = Z
+         for k,t in TERMS.items():
+             principal=self.debt[k];rate=money(t['coupon_rate'])
+             put=following(date.fromisoformat(t['holder_put_nominal']),'FED_NY')
+@@ -343,13 +347,14 @@
+                 o=self.conversions[k]
+                 if self.day<o['settle']<=until and o['method']!='physical':
+                     observed=list(o['vwaps']);estimate=observed+[self.quote()]*(20-len(observed))
+-                    amount+=conversion_settlement(o['principal'],o['rate'],o['method'],estimate)['cash']
++                    cash = conversion_settlement(o['principal'],o['rate'],o['method'],estimate)['cash']
++                    amount+=cash;general+=cash
+             else:
+                 remain=principal
+                 if self.day<put<=min(until,red,mat):
+-                    retired=(remain*money(self.a.put_fraction)/1000).to_integral_value(rounding='ROUND_FLOOR')*1000
+-                    amount+=retired;remain-=retired
+-                if self.day<min(red,mat)<=until:amount+=remain
++                    retired=(remain*money(forecast_fraction)/1000).to_integral_value(rounding='ROUND_FLOOR')*1000
++                    amount+=retired;general+=retired;remain-=retired
++                if self.day<min(red,mat)<=until:amount+=remain;general+=remain
+             for y in range(self.day.year,until.year+1):
+                 for m in ((6,12) if k=='2032' else (3,9)):
+                     rec=date(y,m,1);pay=following(date(y,m,15),'FED_NY')
+@@ -360,10 +365,10 @@
+                     else:
+                         n=principal
+                         if self.day<min(red,mat)<=rec:n=Z
+-                        elif self.day<put<=rec:n-=(n*money(self.a.put_fraction)/1000).to_integral_value(rounding='ROUND_FLOOR')*1000
++                        elif self.day<put<=rec:n-=(n*money(forecast_fraction)/1000).to_integral_value(rounding='ROUND_FLOOR')*1000
+                     amount+=n*rate/2
+         loan=following(date.fromisoformat(self.a.other_loan_repayment),'FED_NY')
+-        if self.day<loan<=until:amount+=self.other
++        if self.day<loan<=until:amount+=self.other;general+=self.other
+         if self.other and self.day<loan:
+             last=getattr(self,'last_loan_interest',START)
+             for y in range(self.day.year,until.year+1):
+@@ -373,7 +378,11 @@
+                         amount+=self.other*money(self.a.other_loan_rate)*money((d-last).days)/365;last=d
+         for y in range(self.day.year,until.year+1):
+             for m in range(1,13):
+-                if self.day<date(y,m,monthrange(y,m)[1])<=until:amount+=max(Z,-money(self.future.annual_operating_cashflow))/12
++                if self.day<date(y,m,monthrange(y,m)[1])<=until:
++                    cash=max(Z,-money(self.future.annual_operating_cashflow))/12
++                    amount+=cash;general+=cash
++        if by_purpose:
++            return general, preferred, max(Z, amount-general-preferred)
+         return amount
+ 
+     def conversion_deadline(self,k):
+@@ -450,7 +459,7 @@
+             k=e['ticker'];p=self.pref[k];interest=p.compound(self.strc_rate if k=='STRC' else None)
+             amt=self.records.get(e['id'],self.expected_regular(e))
+             senior_due=sum((self.pref[j].unpaid*self.fx(j) for j in ORDER[:ORDER.index(k)]),Z)
+-            declared=k!='STRD' or (self.liq.usable>=senior_due+amt and self.liq.legal_budget>=senior_due+amt)
++            declared=k!='STRD' or (self.cash_available_for('STRD_dividend')>=senior_due+amt and self.liq.legal_budget>=senior_due+amt)
+             p.add_regular(amt,declared)
+             if not declared:self.metrics['preferred_omitted_usd']+=amt
+             if k=='STRC' and e['nominal'] in self.opening_credits:self.opening_credit-=self.opening_credits[e['nominal']]
+@@ -639,25 +648,30 @@
+         if self.deferrals:self.metrics['strf_efforts_observations']+=1
+         # Discretionary allocation uses settled cash, after pending commitments.
+         if monthly:
+-            surplus=max(Z,self.liq.usable-target)
+-            if self.policy.retire_strc_surplus and surplus>D('1010000') and self.pref['STRC'].unpaid==0 and not cash_distribution_blockers('STRC',list(self.pref.values())):
+-                outstanding=self.pref['STRC'].shares
+-                n=min(outstanding,(surplus/D('101.6')).to_integral_value(rounding='ROUND_FLOOR'))
+-                if preferred_retirement_allowed('STRC','ordinary',n,outstanding,self.total_issued['STRC']):
+-                    due=advance(self.day,3,'FED_NY')
+-                    escrow=n*D('101.6')
+-                    if escrow>surplus or escrow>self.liq.legal_budget:continue_retirement=False
+-                    else:continue_retirement=True
+-                    if continue_retirement:
+-                        self.liq.record(-escrow,'redemption_setaside');self.liq.restricted+=escrow
+-                        self.pending.append({'kind':'STRC_redemption','due':due,'shares':n,'escrow':escrow,'notice':str(self.day)})
+-                    self.log('STRC_redemption_notice',shares=n,redemption=str(due))
+-            elif surplus>1000 and self.backing()>0:
+-                amount=min(surplus,D(100000)*self.pt['btc'])
+-                self.liq.pay(amount,'Bitcoin_purchase')
+-                units=amount*D('.999')/self.pt['btc'];due=self.settlement(self.day,self.a.asset_settlement_days,'FED_NY')
+-                self.pending.append({'kind':'BTC_buy','due':due,'units':units,'cost':amount});self.metrics['btc_purchased']+=units
++            self.allocate_surplus(max(Z,self.liq.usable-target))
+         if self.a.equity_settlement_days==0 or self.a.asset_settlement_days==0:self.settle_pending()
++
++    def cash_available_for(self,kind):
++        return self.liq.usable
++
++    def allocate_surplus(self,surplus):
++        if self.policy.retire_strc_surplus and surplus>D('1010000') and self.pref['STRC'].unpaid==0 and not cash_distribution_blockers('STRC',list(self.pref.values())):
++            outstanding=self.pref['STRC'].shares
++            n=min(outstanding,(surplus/D('101.6')).to_integral_value(rounding='ROUND_FLOOR'))
++            if preferred_retirement_allowed('STRC','ordinary',n,outstanding,self.total_issued['STRC']):
++                due=advance(self.day,3,'FED_NY')
++                escrow=n*D('101.6')
++                if escrow>surplus or escrow>self.liq.legal_budget:continue_retirement=False
++                else:continue_retirement=True
++                if continue_retirement:
++                    self.liq.record(-escrow,'redemption_setaside');self.liq.restricted+=escrow
++                    self.pending.append({'kind':'STRC_redemption','due':due,'shares':n,'escrow':escrow,'notice':str(self.day)})
++                self.log('STRC_redemption_notice',shares=n,redemption=str(due))
++        elif surplus>1000 and self.backing()>0:
++            amount=min(surplus,D(100000)*self.pt['btc'])
++            self.liq.pay(amount,'Bitcoin_purchase')
++            units=amount*D('.999')/self.pt['btc'];due=self.settlement(self.day,self.a.asset_settlement_days,'FED_NY')
++            self.pending.append({'kind':'BTC_buy','due':due,'units':units,'cost':amount});self.metrics['btc_purchased']+=units
+ 
+     def execute_redemption(self,o):
+         p=self.pref['STRC'];n=min(o['shares'],p.shares)
+@@ -677,8 +691,8 @@
+         # Current ordinary redemption includes accrued dividends to and including
+         # redemption; record entitlement deduction cannot exceed accrued amount.
+         cost=n*101+arrears_fraction+max(Z,accrual-protected)
+-        if self.liq.usable<cost or self.liq.legal_budget<cost:
+-            self.log('redemption_unfunded',requested=cost,available=self.liq.usable);return
++        if self.cash_available_for('STRC_redemption')<cost or self.liq.legal_budget<cost:
++            self.log('redemption_unfunded',requested=cost,available=self.cash_available_for('STRC_redemption'));return
+         self.liq.pay(cost,'STRC_redemption',distribution=True);p.settle(arrears_fraction);p.shares-=n
+         self.metrics['strc_retired']+=n
+         # Class qualification for excise remains explicit: conservative covered

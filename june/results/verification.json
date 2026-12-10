@@ -1,0 +1,8 @@
+{
+  "futures": 125,
+  "trajectories": 1000,
+  "endpoints": 2000,
+  "archived_endpoints_exact_all_original_fields": 500,
+  "fixed50_equals_informed_endpoints_in_actual_half_futures": 320,
+  "max_abs_cash_residual_usd": 1.4e-16
+}

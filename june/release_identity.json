@@ -1,0 +1,22 @@
+{
+  "release": "v2.0.0",
+  "commit": "c1f6438221e216480d1e9639e8efc92cdddd13f6",
+  "source_files": {
+    "simulation.py": "97b4d86066013081b02e1da7d3f96dcc425bb188815f2fa397b19ecf28db4ab5",
+    "mechanics.py": "a386a62b72db305ab8ac47e9bf8376efb7b88786c9ed5912fbe1d240aa0b4ad2",
+    "valuation.py": "88e2dd45ecafb2a83225579e26b496aadc599772aa631653713d1a4b9a1bb9d6",
+    "contracts.py": "5c94e15cb2fc8a4747c7d795ffcd2b4601ff0576a3d0176f5dffed7f277adff9",
+    "date_rules.py": "c0d65170dbebdafcf0be8a7977c4fe3c0dfcb97295fa088f765bac0ed44d1761",
+    "rdm_design.py": "fc9ecacbae02d7225a740d49374fe16be5e02632e5131f0ff1990a8d32e66ad1",
+    "rdm_run.py": "5fbb485375111370086a08a98b580580da008bab2f679b76b2139e81b71f9446",
+    "data/rdm_main.json": "710ea3a2aefdebb294b01b03b5edce3bd71d383abbc338f106c732bfec9126b7",
+    "data/opening.json": "22fc53a47dd8005138b0e647ba87199d52a6b09f1bfc09fee5515b52779da202",
+    "data/preferred_terms.json": "bedbe19b7931479c3c80f798a4db71e9ca55939b0fa990e3fa725dcae7463435",
+    "data/debt_terms.json": "ef5f30a9dabe37828970910191cf4ee4490d9cef71dba8495d4a94817d1f9c4f",
+    "data/make_whole_tables.json": "42cda75dcbbcb7134e2a95547f2f4b39604395712d6efda9f1ccec9d4a90b04f",
+    "data/calendars.json": "d678252cd7dc07d0c18a910b25936a26438dfcc9498b6b79d423a06e6df527f1",
+    "data/historical/Bitcoin_daily_2014_2025.csv": "5a174322d9652239ba530a3105d55c1fdffd2f1af5ee9f98e15eab2f35e64023",
+    "results/rdm/main.jsonl": "118f5f082259f991d9d3c1c7d53cb490a54e5af0623e82f87b71161431733360"
+  },
+  "patched_simulation_sha256": "77fe4b601f57af6549b4166693f4b8c29424f67d9399bb9b79132b4488f9772d"
+}

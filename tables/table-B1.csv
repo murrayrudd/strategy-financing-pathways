@@ -1,0 +1,8 @@
+Input group,Range or branch,Role in a future
+Bitcoin path,"Annual trend −30% to 45%, shock depth 15% to 85%, recovery 0.4 to 4 years.",Separates imposed trend from fluctuations along the path.
+Issuance access,"Closure 0 to 60 months, capacity multiplier 0.05 to 1.25, future programs renewable or unavailable.",Constrains issue dates and executable size.
+Market valuation and rates,"Valuation factor 0.35 to 2.50, STRC base rate 10% to 18%, stress spread 0 to 6 percentage points.",Changes dilution and the cost of outstanding preferred stock.
+Continuation valuation,"Reference volatility 35% to 100%, reference term one to five years.",Changes the common quote used for financing and conversion after opening.
+Operations and tax,"Annual operating cash flow −$300m to $100m, modeled tax rate 0% to 35%.",Changes cash to be raised or retained.
+Distribution allowance,"10% of main futures have zero added capacity, 70% have finite capacity of $0.5bn to $6bn, and 20% have no binding added allowance.",Deliberate design allocation for stress testing.
+Contract and settlement behavior,"Put fractions, conversion, issuer calls, settlement mode, and permitted stock dividends vary.",Changes cash needs and economic common shares.

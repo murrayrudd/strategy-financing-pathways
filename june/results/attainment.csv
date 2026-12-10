@@ -1,0 +1,17 @@
+horizon,policy,authority,forecast,n,cash_service,preferred_continuity,common_preservation,joint_success,bitcoin_growth,cash_and_floor,joint_and_floor
+2031-06-30,common_12m,pooled,informed,125,123,83,61,44,0,,
+2031-06-30,common_12m,pooled,fixed50,125,123,83,61,44,0,,
+2031-06-30,common_12m,june,informed,125,16,8,10,6,0,13,5
+2031-06-30,common_12m,june,fixed50,125,11,6,7,4,0,10,4
+2031-06-30,retire_12m,pooled,informed,125,123,63,62,34,0,,
+2031-06-30,retire_12m,pooled,fixed50,125,123,59,63,33,0,,
+2031-06-30,retire_12m,june,informed,125,21,8,11,5,0,20,5
+2031-06-30,retire_12m,june,fixed50,125,17,5,9,2,0,17,2
+2033-06-30,common_12m,pooled,informed,125,117,78,66,48,0,,
+2033-06-30,common_12m,pooled,fixed50,125,118,78,64,47,0,,
+2033-06-30,common_12m,june,informed,125,9,3,6,3,0,8,2
+2033-06-30,common_12m,june,fixed50,125,5,2,4,2,0,5,2
+2033-06-30,retire_12m,pooled,informed,125,119,57,68,36,0,,
+2033-06-30,retire_12m,pooled,fixed50,125,119,55,67,34,0,,
+2033-06-30,retire_12m,june,informed,125,17,6,9,4,0,17,4
+2033-06-30,retire_12m,june,fixed50,125,15,4,8,2,0,15,2

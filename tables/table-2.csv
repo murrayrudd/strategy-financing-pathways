@@ -1,0 +1,12 @@
+Rule or outcome,Decision or threshold,Timing or comparison basis
+A. Financing policy families,,
+Common,Issue common for funding. Allocate eligible surplus to Bitcoin.,3- or 12-month liquidity target
+Dual,Common rule plus eligible monthly STRC issuance.,3- or 12-month target
+Capped dual,"Dual rule, with preferred claims capped at 50% of assets for new issuance.","Includes outstanding, pending, and proposed claims"
+Retirement,Common financing with eligible surplus directed to contractual STRC redemption.,3- or 12-month target
+B. Payment and common shareholder objectives,,
+Cash service,Pay all continuing operating and debt obligations.,Every due date through evaluation
+Preferred continuity,Maintain service and pay every due distribution across all preferred series in a permitted form.,No omission since opening
+Common preservation,Maintain service and face backing of at least $80.25 per economic common share (rounded).,Endpoint relative to opening
+Bitcoin accumulation,Maintain service and exceed opening settled Bitcoin per economic share.,"Endpoint above 227,662 satoshis (rounded)"
+Joint success,"Meet cash service, preferred continuity, and common preservation together.",Payment history and endpoint backing

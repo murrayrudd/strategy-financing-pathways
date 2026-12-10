@@ -1,0 +1,8 @@
+Claim,Principal payment or distribution terms,Exposure borne by the holder
+Convertible debt,"Six series with interest, holder puts, and dated maturities. Eligible conversion may be settled in cash, shares, or both.",Priority over preferred and common. Conversion or repayment changes the claim on the treasury.
+Strife (STRF),10% cumulative cash dividends in US dollars.,"Dividend continuity, arrears, and senior preferred protection."
+Stretch (STRC),"Variable, cumulative cash dividends in US dollars, semimonthly under the June certificate. No common conversion.",Rate and payment continuity. New issues add claims ahead of common without issuing common shares.
+Stream (STRE),10% cumulative cash dividends in euros.,Dividend continuity and the issuer’s dollar cost of a euro obligation.
+Strike (STRK),"8% cumulative dividends, payable in cash, common shares, or both. Convertible into common.",Dividend and conversion value. Stock settlement can expand the common share count.
+Stride (STRD),10% noncumulative cash dividends when declared.,A missed distribution leaves no equivalent cumulative arrear.
+Common (MSTR and Class B),Residual after senior claims. Class A common trades as MSTR.,Dollar backing and gross Bitcoin per share can move in different directions.

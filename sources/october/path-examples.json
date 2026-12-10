@@ -1,0 +1,45 @@
+{
+  "main_0000": [
+    {
+      "id": "main_0000",
+      "policy": "common_12m",
+      "joint_success": true,
+      "common_backing_per_share": 143.79487201480035,
+      "Bitcoin_per_economic_share": 0.0013735234963995213
+    },
+    {
+      "id": "main_0000",
+      "policy": "dual_12m",
+      "joint_success": true,
+      "common_backing_per_share": 138.94173725513056,
+      "Bitcoin_per_economic_share": 0.0015635710315036154
+    }
+  ],
+  "closest_accumulation": {
+    "id": "main_0688",
+    "policy": "dual_3m",
+    "joint_success": false,
+    "common_backing_per_share": 3488.677832880273,
+    "Bitcoin_per_economic_share": 0.0022747058945664362
+  },
+  "protected_retirement": [
+    {
+      "id": "challenge_0267",
+      "structure": "face",
+      "last_date": "2033-05-31",
+      "operating_shortfall": {
+        "date": "2033-05-31",
+        "amount_usd": 22538164.45686455
+      }
+    },
+    {
+      "id": "challenge_0267",
+      "structure": "continuation",
+      "last_date": "2033-05-31",
+      "operating_shortfall": {
+        "date": "2033-05-31",
+        "amount_usd": 22538164.45686455
+      }
+    }
+  ]
+}

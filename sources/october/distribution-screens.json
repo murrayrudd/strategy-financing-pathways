@@ -1,0 +1,212 @@
+[
+  {
+    "phase": "challenge",
+    "distribution_mode": "calendar_allowance",
+    "policy": "common_12m",
+    "n": 128,
+    "joint_success": 41
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "calendar_allowance",
+    "policy": "retire_12m",
+    "n": 128,
+    "joint_success": 34
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "calendar_allowance",
+    "policy": "retire_protected_12m",
+    "n": 128,
+    "joint_success": 43
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "net_asset_screen",
+    "policy": "common_12m",
+    "n": 128,
+    "joint_success": 53
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "net_asset_screen",
+    "policy": "retire_12m",
+    "n": 128,
+    "joint_success": 57
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "net_asset_screen",
+    "policy": "retire_protected_12m",
+    "n": 128,
+    "joint_success": 57
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "net_asset_screen_20",
+    "policy": "common_12m",
+    "n": 128,
+    "joint_success": 53
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "net_asset_screen_20",
+    "policy": "retire_12m",
+    "n": 128,
+    "joint_success": 57
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "net_asset_screen_20",
+    "policy": "retire_protected_12m",
+    "n": 128,
+    "joint_success": 57
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "no_exogenous_allowance",
+    "policy": "common_12m",
+    "n": 128,
+    "joint_success": 53
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "no_exogenous_allowance",
+    "policy": "retire_12m",
+    "n": 128,
+    "joint_success": 57
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "no_exogenous_allowance",
+    "policy": "retire_protected_12m",
+    "n": 128,
+    "joint_success": 57
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "rolling_allowance",
+    "policy": "common_12m",
+    "n": 128,
+    "joint_success": 40
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "rolling_allowance",
+    "policy": "retire_12m",
+    "n": 128,
+    "joint_success": 34
+  },
+  {
+    "phase": "challenge",
+    "distribution_mode": "rolling_allowance",
+    "policy": "retire_protected_12m",
+    "n": 128,
+    "joint_success": 38
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "calendar_allowance",
+    "policy": "common_12m",
+    "n": 125,
+    "joint_success": 48
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "calendar_allowance",
+    "policy": "retire_12m",
+    "n": 125,
+    "joint_success": 36
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "calendar_allowance",
+    "policy": "retire_protected_12m",
+    "n": 125,
+    "joint_success": 50
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "net_asset_screen",
+    "policy": "common_12m",
+    "n": 125,
+    "joint_success": 67
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "net_asset_screen",
+    "policy": "retire_12m",
+    "n": 125,
+    "joint_success": 69
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "net_asset_screen",
+    "policy": "retire_protected_12m",
+    "n": 125,
+    "joint_success": 69
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "net_asset_screen_20",
+    "policy": "common_12m",
+    "n": 125,
+    "joint_success": 67
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "net_asset_screen_20",
+    "policy": "retire_12m",
+    "n": 125,
+    "joint_success": 69
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "net_asset_screen_20",
+    "policy": "retire_protected_12m",
+    "n": 125,
+    "joint_success": 69
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "no_exogenous_allowance",
+    "policy": "common_12m",
+    "n": 125,
+    "joint_success": 67
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "no_exogenous_allowance",
+    "policy": "retire_12m",
+    "n": 125,
+    "joint_success": 69
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "no_exogenous_allowance",
+    "policy": "retire_protected_12m",
+    "n": 125,
+    "joint_success": 69
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "rolling_allowance",
+    "policy": "common_12m",
+    "n": 125,
+    "joint_success": 48
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "rolling_allowance",
+    "policy": "retire_12m",
+    "n": 125,
+    "joint_success": 36
+  },
+  {
+    "phase": "main",
+    "distribution_mode": "rolling_allowance",
+    "policy": "retire_protected_12m",
+    "n": 125,
+    "joint_success": 42
+  }
+]

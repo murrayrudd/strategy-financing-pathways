@@ -1,0 +1,49 @@
+{
+  "selected_futures": 125,
+  "reference_survivors": 116,
+  "all_mixes_matched_futures": 92,
+  "policies": [
+    {
+      "policy": "replay_STRC_0pct",
+      "n": 92,
+      "cash_service": 92,
+      "preferred_continuity": 91,
+      "common_preservation": 62,
+      "joint_success": 62,
+      "paired_common_survivors": 92,
+      "median_backing_difference_per_share": 0.0,
+      "median_total_gross_usd": 6630842517.916586,
+      "max_funding_gap_before_stop_usd": 0.0,
+      "paired_joint_gains": 0,
+      "paired_joint_losses": 0
+    },
+    {
+      "policy": "replay_STRC_25pct",
+      "n": 92,
+      "cash_service": 91,
+      "preferred_continuity": 90,
+      "common_preservation": 60,
+      "joint_success": 60,
+      "paired_common_survivors": 91,
+      "median_backing_difference_per_share": -2.573222945926318,
+      "median_total_gross_usd": 6630840424.232353,
+      "max_funding_gap_before_stop_usd": 203861.64199632534,
+      "paired_joint_gains": 0,
+      "paired_joint_losses": 2
+    },
+    {
+      "policy": "replay_STRC_50pct",
+      "n": 92,
+      "cash_service": 90,
+      "preferred_continuity": 88,
+      "common_preservation": 59,
+      "joint_success": 59,
+      "paired_common_survivors": 90,
+      "median_backing_difference_per_share": -5.091300763342247,
+      "median_total_gross_usd": 6630840331.925711,
+      "max_funding_gap_before_stop_usd": 202534.88482140552,
+      "paired_joint_gains": 1,
+      "paired_joint_losses": 4
+    }
+  ]
+}

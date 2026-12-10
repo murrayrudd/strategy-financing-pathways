@@ -1,0 +1,9 @@
+Comparison,Futures retained,What enters the calculation
+Main attainment,"2,000 for each policy and valuation.",Cash failures count as unmet outcomes.
+Challenge attainment,512 separate futures for each policy and valuation.,Different shocks and historical block period.
+Failure discovery,"1,500 main training, 500 held out, 512 challenge.","Regions fit once, then evaluated on both test sets."
+Main continuous regret,"Continuation: 1,885 shared survivors in 2031 and 1,740 in 2033. Face: 1,868 and 1,710.",All eight candidates maintain cash service in the same future.
+"Matched funding, June 2033","Main continuation: 125 selected, 116 reference survivors, 92 matched, 90 paired survivors at 50% STRC.",Binary outcomes retain both alternative cash failures. Continuous differences require paired survival.
+Structural screens,"125 main and 128 challenge cases crossed with five screens, five 12-month candidates, and both valuations.",The protected rule is the fifth candidate. Later screen comparisons reuse challenge cases.
+Closure continuations,125 main futures preselected. Each policy enters an extension only if it reached that endpoint with service intact.,Both issue programs close for one further year.
+June authority and put forecasts,"125 main futures, two 12-month policies, four settings. Timing check uses the same 125.","1,000 primary trajectories and 250 for the timing check. All paths enter binary comparisons."

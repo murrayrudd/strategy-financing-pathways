@@ -1,0 +1,25 @@
+{
+  "workflow": {
+    "nodes": [
+      ["evidence", "Corporate evidence", "Opening balances, terms, event dates", 0.25, 0.86, 0.44, 0.16],
+      ["external", "External conditions", "Bitcoin paths, prices, access, capacity", 0.75, 0.86, 0.44, 0.16],
+      ["choices", "Management choices", "Four financing rules × two liquidity targets", 0.25, 0.62, 0.44, 0.16],
+      ["futures", "Matched futures", "Each policy faces the same external paths", 0.75, 0.62, 0.44, 0.16],
+      ["ledger", "Dated ledger and investor objectives", "Compare payment history, dollar backing, and Bitcoin per share", 0.50, 0.38, 0.65, 0.16],
+      ["attain", "Attainment", "Which objectives are met?", 0.17, 0.12, 0.30, 0.14],
+      ["discovery", "Scenario discovery", "Which warnings transfer?", 0.50, 0.12, 0.30, 0.14],
+      ["regret", "Regret", "What is forgone?", 0.83, 0.12, 0.30, 0.14]
+    ],
+    "edges": [["evidence","choices"],["external","futures"],["choices","ledger"],["futures","ledger"],["ledger","attain"],["ledger","discovery"],["ledger","regret"]]
+  },
+  "transactions": {
+    "nodes": [
+      ["review","1  Review cash needs","Known obligations, spendable cash,\nliquidity target",0.25,0.79,0.42,0.235],
+      ["commit","2  Commit financing","An issue creates a claim and a\npending receipt",0.75,0.79,0.42,0.235],
+      ["settle","3  Settle the transaction","Eligible proceeds become spendable.\nPurchased Bitcoin enters holdings.",0.75,0.35,0.42,0.235],
+      ["pay","4  Make or omit payments","Debt and operating shortfalls stop the path.\nPreferred omissions are recorded.",0.25,0.35,0.42,0.235]
+    ],
+    "edges": [["review","commit"],["commit","settle"],["settle","pay"],["pay","review"]],
+    "footer": "Common issuance adds shares. STRC issuance adds a senior claim and future distributions."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2028-09-15",
+  "kind": "debt_principal",
+  "security": "2031",
+  "requested": 301829000.0,
+  "unrestricted": 7707701.298878076,
+  "reserve": 3610647901.840106,
+  "cash": 3619753063.8613253,
+  "required_floor": 2156553480.2642913,
+  "economic_shares": 420960849.47895116,
+  "shortfall": 294121298.7011219
+}

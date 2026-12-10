@@ -1,0 +1,50 @@
+[
+  {
+    "phase": "challenge",
+    "structure": "continuation",
+    "horizon": "2031-06-30",
+    "n": 476
+  },
+  {
+    "phase": "challenge",
+    "structure": "continuation",
+    "horizon": "2033-06-30",
+    "n": 427
+  },
+  {
+    "phase": "challenge",
+    "structure": "face",
+    "horizon": "2031-06-30",
+    "n": 468
+  },
+  {
+    "phase": "challenge",
+    "structure": "face",
+    "horizon": "2033-06-30",
+    "n": 419
+  },
+  {
+    "phase": "main",
+    "structure": "continuation",
+    "horizon": "2031-06-30",
+    "n": 1885
+  },
+  {
+    "phase": "main",
+    "structure": "continuation",
+    "horizon": "2033-06-30",
+    "n": 1740
+  },
+  {
+    "phase": "main",
+    "structure": "face",
+    "horizon": "2031-06-30",
+    "n": 1868
+  },
+  {
+    "phase": "main",
+    "structure": "face",
+    "horizon": "2033-06-30",
+    "n": 1710
+  }
+]

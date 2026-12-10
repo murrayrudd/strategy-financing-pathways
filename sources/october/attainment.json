@@ -1,0 +1,162 @@
+[
+  {
+    "policy": "capped_12m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1947,
+    "preferred_continuity": 1113,
+    "common_preservation": 862,
+    "joint_success": 509,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "capped_3m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1906,
+    "preferred_continuity": 1079,
+    "common_preservation": 863,
+    "joint_success": 507,
+    "bitcoin_growth": 3
+  },
+  {
+    "policy": "common_12m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1949,
+    "preferred_continuity": 1295,
+    "common_preservation": 896,
+    "joint_success": 631,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "common_3m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1904,
+    "preferred_continuity": 1258,
+    "common_preservation": 896,
+    "joint_success": 624,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "dual_12m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1946,
+    "preferred_continuity": 1090,
+    "common_preservation": 864,
+    "joint_success": 505,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "dual_3m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1905,
+    "preferred_continuity": 1056,
+    "common_preservation": 868,
+    "joint_success": 504,
+    "bitcoin_growth": 3
+  },
+  {
+    "policy": "retire_12m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1951,
+    "preferred_continuity": 1061,
+    "common_preservation": 907,
+    "joint_success": 517,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "retire_3m",
+    "horizon": "2031-06-30",
+    "n": 2000,
+    "cash_service": 1906,
+    "preferred_continuity": 994,
+    "common_preservation": 902,
+    "joint_success": 492,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "capped_12m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1841,
+    "preferred_continuity": 984,
+    "common_preservation": 925,
+    "joint_success": 536,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "capped_3m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1766,
+    "preferred_continuity": 926,
+    "common_preservation": 929,
+    "joint_success": 533,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "common_12m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1857,
+    "preferred_continuity": 1198,
+    "common_preservation": 972,
+    "joint_success": 680,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "common_3m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1782,
+    "preferred_continuity": 1131,
+    "common_preservation": 966,
+    "joint_success": 668,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "dual_12m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1844,
+    "preferred_continuity": 954,
+    "common_preservation": 925,
+    "joint_success": 531,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "dual_3m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1767,
+    "preferred_continuity": 897,
+    "common_preservation": 930,
+    "joint_success": 529,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "retire_12m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1875,
+    "preferred_continuity": 972,
+    "common_preservation": 981,
+    "joint_success": 543,
+    "bitcoin_growth": 0
+  },
+  {
+    "policy": "retire_3m",
+    "horizon": "2033-06-30",
+    "n": 2000,
+    "cash_service": 1813,
+    "preferred_continuity": 906,
+    "common_preservation": 980,
+    "joint_success": 525,
+    "bitcoin_growth": 0
+  }
+]

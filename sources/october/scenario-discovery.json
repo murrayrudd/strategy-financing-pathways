@@ -1,0 +1,621 @@
+{
+  "all_settings": [
+    {
+      "key": "2031-06-30|continuation|capped_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|capped_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|capped_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|capped_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|capped_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|capped_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|common_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|common_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|common_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|common_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|common_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|common_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|dual_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|dual_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|dual_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|dual_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|dual_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|dual_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|retire_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|retire_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|retire_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|retire_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|continuation|retire_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|continuation|retire_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|capped_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|capped_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|capped_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|capped_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|capped_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|capped_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|common_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|common_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|common_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|common_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|common_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|common_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|dual_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|dual_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|dual_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|dual_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|dual_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|dual_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|retire_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|retire_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|retire_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|retire_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2031-06-30|face|retire_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2031-06-30|face|retire_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|capped_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|capped_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|capped_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|capped_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|capped_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|capped_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|common_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|common_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|common_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|common_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|common_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|common_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|dual_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|dual_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|dual_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|dual_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|dual_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|dual_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|retire_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|retire_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|retire_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|retire_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|continuation|retire_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|continuation|retire_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|capped_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|capped_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|capped_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|capped_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|capped_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|capped_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|common_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|common_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|common_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|common_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|common_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|common_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|dual_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|dual_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|dual_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|dual_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|dual_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|dual_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|retire_12m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|retire_12m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|retire_12m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|retire_3m|cash_service",
+      "failure_of": "cash_service",
+      "validation_screen_pass": false
+    },
+    {
+      "key": "2033-06-30|face|retire_3m|common_preservation",
+      "failure_of": "common_preservation",
+      "validation_screen_pass": true
+    },
+    {
+      "key": "2033-06-30|face|retire_3m|preferred_continuity",
+      "failure_of": "preferred_continuity",
+      "validation_screen_pass": true
+    }
+  ],
+  "displayed": [
+    {
+      "failure_of": "cash_service",
+      "rules": [
+        {
+          "valuation_factor": {
+            "lo": 0.4447791166107893,
+            "hi": null
+          },
+          "strc_budget": {
+            "lo": 3542167729.9289446,
+            "hi": null
+          },
+          "legal_regime": {
+            "allowed": [
+              "finite",
+              "unlimited"
+            ]
+          },
+          "path_family": {
+            "allowed": [
+              "block"
+            ]
+          }
+        },
+        {
+          "cagr": {
+            "lo": null,
+            "hi": -0.10778790525331279
+          },
+          "shock_depth": {
+            "lo": 0.1895884152972569,
+            "hi": null
+          },
+          "strc_rate": {
+            "lo": 0.10578352661739514,
+            "hi": null
+          },
+          "legal_regime": {
+            "allowed": [
+              "finite",
+              "unlimited"
+            ]
+          }
+        }
+      ],
+      "holdout": {
+        "n": 500,
+        "failures": 39,
+        "inside": 176,
+        "hits": 36,
+        "density": 0.20454545454545456,
+        "coverage": 0.9230769230769231,
+        "mass": 0.352
+      },
+      "challenge": {
+        "n": 512,
+        "failures": 54,
+        "inside": 263,
+        "hits": 42,
+        "density": 0.1596958174904943,
+        "coverage": 0.7777777777777778,
+        "mass": 0.513671875
+      }
+    },
+    {
+      "failure_of": "common_preservation",
+      "rules": [
+        {
+          "cagr": {
+            "lo": null,
+            "hi": 0.09690346724885329
+          }
+        }
+      ],
+      "holdout": {
+        "n": 500,
+        "failures": 250,
+        "inside": 252,
+        "hits": 229,
+        "density": 0.9087301587301587,
+        "coverage": 0.916,
+        "mass": 0.504
+      },
+      "challenge": {
+        "n": 512,
+        "failures": 284,
+        "inside": 271,
+        "hits": 248,
+        "density": 0.915129151291513,
+        "coverage": 0.8732394366197183,
+        "mass": 0.529296875
+      }
+    },
+    {
+      "failure_of": "preferred_continuity",
+      "rules": [
+        {
+          "legal_regime": {
+            "allowed": [
+              "zero"
+            ]
+          }
+        },
+        {
+          "annual_legal_budget": {
+            "lo": null,
+            "hi": 2440321272.9753017
+          },
+          "legal_regime": {
+            "allowed": [
+              "finite",
+              "zero"
+            ]
+          }
+        }
+      ],
+      "holdout": {
+        "n": 500,
+        "failures": 197,
+        "inside": 172,
+        "hits": 154,
+        "density": 0.8953488372093024,
+        "coverage": 0.7817258883248731,
+        "mass": 0.344
+      },
+      "challenge": {
+        "n": 512,
+        "failures": 216,
+        "inside": 170,
+        "hits": 159,
+        "density": 0.9352941176470588,
+        "coverage": 0.7361111111111112,
+        "mass": 0.33203125
+      }
+    }
+  ]
+}

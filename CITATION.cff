@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying journal manuscript and identify the replication release or commit."
+type: software
+title: "Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy (replication materials)"
+authors:
+  - family-names: Rudd
+    given-names: Murray A.
+    orcid: "https://orcid.org/0000-0001-9533-5070"
+version: 1.0.0
+repository-code: "https://github.com/murrayrudd/strategy-financing-pathways"
+license: MIT
+keywords:
+  - Bitcoin treasury companies
+  - corporate financing
+  - deep uncertainty
+  - robust decision making
+  - shareholder dilution
+preferred-citation:
+  type: unpublished
+  title: "Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy"
+  authors:
+    - family-names: Rudd
+      given-names: Murray A.
+      orcid: "https://orcid.org/0000-0001-9533-5070"
+  year: 2026
+references:
+  - type: unpublished
+    title: "Financing feasibility and shareholder outcomes in a Bitcoin treasury company: historical validation and conditional stress testing of Strategy"
+    authors:
+      - family-names: Rudd
+        given-names: Murray A.
+    year: 2026
+    doi: "10.2139/ssrn.7593458"
+  - type: unpublished
+    title: "Financing resilience and shareholder outcomes in a Bitcoin treasury company: robust decision making and regret analysis for Strategy"
+    authors:
+      - family-names: Rudd
+        given-names: Murray A.
+    year: 2026
+    doi: "10.2139/ssrn.7632598"

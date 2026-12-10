@@ -1,0 +1,4 @@
+Failure outcome,Fitted condition for 12-month common financing,Holdout density / coverage (%),Challenge density / coverage (%),"Validated fits, all settings"
+Cash service,Two fitted regions with low precision,20.5 / 92.3,16.0 / 77.8,0 / 32
+Preferred continuity,Zero allowance or finite annual capacity ≤$2.44bn,89.5 / 78.2,93.5 / 73.6,27 / 32
+Common backing,Underlying annual Bitcoin trend ≤9.69%,90.9 / 91.6,91.5 / 87.3,32 / 32

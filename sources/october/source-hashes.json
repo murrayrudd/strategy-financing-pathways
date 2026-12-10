@@ -1,0 +1,15 @@
+{
+  "model/analysis/bitcoin_per_share_analysis.json": "f689b323e2bd7261e10f584b7dc662311c02c41636a7a1ee6ab68ef754da6f45",
+  "model/data/debt_terms.json": "ef5f30a9dabe37828970910191cf4ee4490d9cef71dba8495d4a94817d1f9c4f",
+  "model/data/opening.json": "22fc53a47dd8005138b0e647ba87199d52a6b09f1bfc09fee5515b52779da202",
+  "model/data/preferred_terms.json": "bedbe19b7931479c3c80f798a4db71e9ca55939b0fa990e3fa725dcae7463435",
+  "model/data/rdm_protocol.json": "b7f8b5f49b1f0e6b6357a55c530f30b129e12da3144a50b6906b61a790fd1c82",
+  "model/publication/figure_data/figure_5_matched_funding.csv": "1a5316f852695ec8691182b8dbeb191d509c99bdc4e0490fa3a959b3ad075a9f",
+  "model/publication/figure_data/figure_7_regret_objectives.csv": "3c2658b54827aea7a1440e2ded1fa12dbf0bb6f837b059051b80bf10f4ac628a",
+  "model/results/analysis/legal_headroom_cash_loss_cases.json": "5fce36e3a2da58937a555ccccbe428d0f1e764cf04f6659074f2be20f01120fd",
+  "model/results/analysis/robustness_summary.json": "649901d9bb51f6781adec279f9761b7010f49c1af584c96336f78db04efdf61d",
+  "model/results/analysis/scenario_discovery.json": "79ec57767ce75ff50c455ea71c431d3e0bd4c60a9d28c358e2197047e66b7e9b",
+  "model/results/rdm/main.jsonl": "118f5f082259f991d9d3c1c7d53cb490a54e5af0623e82f87b71161431733360",
+  "model/results/technical_revision/capacity_outcome_counts.json": "3d00141af6490fab93d372a815120c4b270ae7361554bf751e7b787b9fecc92d",
+  "model/results/technical_revision/matched_funding_summary.json": "009d85e1c391b731400c6577828aac13ddaf3805c14c54d3815252ec2b2f2ddd"
+}
