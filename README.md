@@ -1,6 +1,6 @@
 # Financing pathways for a Bitcoin treasury company
 
-Replication materials for v08 of Murray A. Rudd’s journal manuscript, *Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy*.
+Replication materials for v09 of Murray A. Rudd’s journal manuscript, *Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy*.
 
 A Bitcoin treasury company can meet its debt payments while missing a preferred dividend or leaving less Bitcoin behind each common share. This study reconstructs Strategy’s financing history and compares eight financing policies under matched futures. It asks which pathways protect each investor objective and what an investor must believe about financing access, spending authority, and the use of proceeds for that protection to hold.
 
@@ -12,7 +12,7 @@ A Bitcoin treasury company can meet its debt payments while missing a preferred 
 | Attainment of payment and shareholder objectives in June 2031 and June 2033 | [Table 3](tables/table-3.csv), [October model counts for all eight policies](sources/october/attainment.json) |
 | Main and challenge futures, scenario discovery, regret and matched financing | [October RDM release v2.0.0](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0), [October model results used in this manuscript](sources/october/) |
 | June restrictions on reserve and Bitcoin sale proceeds, uncertain noteholder exercise, and financing timing | [Protocol](june/protocol.md), [primary and timing records](june/records/), [paired results](june/results/), [Table 6](tables/table-6.csv) |
-| July–September observations discussed in Section 5.2 | [Figure 6. Treasury cash flows](figures/figure-6.png), [reported sources and uses](sources/quarter-cash-flows.csv), [filed quarter-end inputs](sources/quarter-end.csv), [share definitions and dividend terms](docs/primary-sources.md) |
+| July–September observations discussed in Section 5.2 | [Figure 6. Sources and uses of cash](figures/figure-6.png), [consolidated cash statements](sources/quarter-cash-statements.csv), [issuance and Bitcoin sale disclosures](sources/quarter-cash-flows.csv), [filed quarter-end inputs](sources/quarter-end.csv), [share definitions and dividend terms](docs/primary-sources.md) |
 | Six figures, six main tables and four appendix tables | [Journal exhibit map](docs/manuscript-map.md), [original artwork](figures/), [tables](tables/), [captions and notes](docs/captions.csv) |
 
 ## Reproduce the journal exhibits
@@ -24,7 +24,7 @@ python -m pip install -r requirements.txt
 python reproduce.py quick
 ```
 
-After installation the quick rebuild runs offline. It renders six figures in PNG, SVG and PDF, rebuilds five numerical tables from the archived results and inputs, checks their values against the manuscript, and exports five descriptive tables. It also checks the opening Bitcoin-per-share break-even calculation, the accumulation near miss, the dated shortfalls, the paired timing check, and the observed September share ratios. Outputs appear in `build/quick/`. Supply a fresh `--work` directory for another run.
+After installation the quick rebuild runs offline. It renders six figures in PNG, SVG and PDF, rebuilds five numerical tables from the archived results and inputs, checks their values against the manuscript, and exports five descriptive tables. It also checks the opening Bitcoin-per-share break-even calculation, the accumulation near miss, the dated shortfalls, the paired timing check, the observed September share ratios, and the balance of third-quarter cash sources and uses. Outputs appear in `build/quick/`. Supply a fresh `--work` directory for another run.
 
 ## Repeat the June experiment
 

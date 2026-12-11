@@ -7,3 +7,6 @@ quarter,measure,amount,unit,filing_section
 2026-Q3,bitcoin_purchased,7218,BTC,Bitcoin Activity and Holdings / purchases
 2026-Q3,bitcoin_sold,5552,BTC,Bitcoin Activity and Holdings / sales
 2026-Q3,total_preferred_cash_dividends,419.123,USD million,Liquidity and Capital Resources / Preferred Stock
+2026-H1,bitcoin_sale_value_through_june,83.205,USD million,June Form 10-Q / Note 4 Digital Assets / sales
+2026-Q3,proceeds_used_for_other_treasury_purposes,4819.630,USD million,September Form 10-Q / BTC Yield / other bitcoin treasury purposes
+2026-Q3,total_proceeds_used_in_btc_yield_table,5407.723,USD million,September Form 10-Q / BTC Yield / total proceeds used

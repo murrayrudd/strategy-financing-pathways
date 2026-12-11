@@ -1,8 +1,8 @@
 # Journal manuscript to evidence
 
-The numbering follows v08 of *Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy*. Table 3 reports the attainment counts shown in Figure 4 of v07. Figures 5–7 of v07 are now Figures 4–6, and Tables 3–5 are now Tables 4–6.
+The numbering follows v09 of *Financing pathways for a Bitcoin treasury company: robust decision making and shareholder outcomes at Strategy*. Table 3 reports the attainment counts shown in Figure 4 of v07. Figures 5–7 of v07 are now Figures 4–6, and Tables 3–5 are now Tables 4–6.
 
-The [historical commit](https://github.com/murrayrudd/strategy-financing-feasibility/tree/29762c888d69e504a81b53b508d3fa8d6d26e862) supplies the early reconstruction. The [October v2.0.0 release](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0) supplies the later instrument checks and long-horizon RDM experiment. Table 5 in the October working paper covered matched financing. The June spending-authority and put-forecast experiment appears in [Table 6 of v08](../tables/table-6.csv).
+The [historical commit](https://github.com/murrayrudd/strategy-financing-feasibility/tree/29762c888d69e504a81b53b508d3fa8d6d26e862) supplies the early reconstruction. The [October v2.0.0 release](https://github.com/murrayrudd/strategy-financing-rdm-v2/releases/tag/v2.0.0) supplies the later instrument checks and long-horizon RDM experiment. Table 5 in the October working paper covered matched financing. The June spending-authority and put-forecast experiment appears in [Table 6](../tables/table-6.csv).
 
 ## Figures
 
@@ -13,9 +13,9 @@ The [historical commit](https://github.com/murrayrudd/strategy-financing-feasibi
 | [3. From a financing decision to the next payment](../figures/figure-3.png) | [Transaction sequence](../sources/diagrams.json) | Commitment, settlement, payment and the next decision. [October engine](https://github.com/murrayrudd/strategy-financing-rdm-v2/blob/c1f6438221e216480d1e9639e8efc92cdddd13f6/model/simulation.py), [June implementation](../june/board_rules.py) |
 | [4. Opportunity costs for different common shareholder objectives](../figures/figure-4.png) | [Eight policy rows, medians and 90th percentiles](../sources/october/regret.csv) | October `publication/figure_data/figure_7_regret_objectives.csv`. Both panels use the 1,740 main futures in which all eight policies maintain cash service at June 2033. The Bitcoin panel uses thousands of satoshis. |
 | [5. Changes in common shareholder exposure at matched funding](../figures/figure-5.png) | [90 paired changes](../sources/october/matched-funding.csv), [reference and alternative cohort counts](../sources/october/funding-cohort.json) | October `publication/figure_data/figure_5_matched_funding.csv`. Of 92 matched main futures, two alternative cash failures are retained in the attainment count. The scatter uses the 90 paired survivors. |
-| [6. Selected treasury cash flows at Strategy, July–September 2026](../figures/figure-6.png) | [Filing amounts and units](../sources/quarter-cash-flows.csv), [Sankey plotting code](../scripts/quarter_flows.py) | [Strategy’s September 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm), “Bitcoin Activity and Holdings,” notes (g) and (h), and “Capital Markets Activity.” The figure traces the portion of common proceeds used to purchase Bitcoin and the disclosed uses of Bitcoin sale proceeds. |
+| [6. Sources and uses of cash at Strategy, July–September 2026](../figures/figure-6.png) | [Consolidated cash statements](../sources/quarter-cash-statements.csv), [issuance and Bitcoin sale disclosures](../sources/quarter-cash-flows.csv), [Sankey plotting code](../scripts/quarter_flows.py) | The [June Form 10-Q](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000044/mstr-20260630.htm) and [September Form 10-Q](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm) supply the six- and nine-month cash flow statements. The September filing also gives the uses of equity and Bitcoin sale proceeds. [Reconciliation notes](reproduction.md#figure-6) |
 
-The [plotting script](../scripts/plots.py) reproduces all six figures. The [captions and table notes](captions.csv) follow v08.
+The [plotting script](../scripts/plots.py) reproduces all six figures. The [captions and table notes](captions.csv) follow v09.
 
 ## Tables and appendices
 

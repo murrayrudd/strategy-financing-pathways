@@ -240,6 +240,7 @@ def audit_matched_funding():
 
 def rebuild(destination):
     from .plots import render_all
+    from .quarter_flows import quarter_cash_bridge
     with tempfile.TemporaryDirectory(prefix="journal-exhibits-", dir=destination.parent) as temp:
         stage = Path(temp) / "output"
         tables = stage / "tables"
@@ -262,6 +263,11 @@ def rebuild(destination):
             else:
                 shutil.copyfile(source, tables / source.name)
         quarter_and_break_even(tables)
+        sources, uses = quarter_cash_bridge()
+        cash_rows = [["side", "item", "usd_thousands"]]
+        for side, flows in (("source", sources), ("use_or_balance_change", uses)):
+            cash_rows.extend((side, item, amount) for item, amount in flows.items())
+        save_csv(tables / "quarter-cash-bridge.csv", cash_rows)
         path_examples(tables)
         timing_check(tables)
         summary = audit_matched_funding()
